@@ -1,0 +1,42 @@
+/* Fiches de vocabulaire — Willkommen in Deutschland */
+
+.vocabulary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 14px;
+    margin-bottom: 40px;
+}
+
+.vocabulary-card {
+    padding: 14px 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.vocabulary-word {
+    margin-bottom: 2px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.vocabulary-translation {
+    margin-bottom: 8px;
+    color: var(--teal-dark);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.vocabulary-example {
+    margin-top: 4px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 12px;
+}
+
+@media (max-width: 520px) {
+    .vocabulary-grid {
+        grid-template-columns: 1fr;
+    }
+}
