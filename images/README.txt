@@ -1,0 +1,1 @@
+Place ici les images du site. Ajoute un texte alternatif pertinent à chaque image.
