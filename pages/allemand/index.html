@@ -1,173 +1,266 @@
-
 <!DOCTYPE html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Apprendre l'allemand : vocabulaire par thème, grammaire, conjugaison et exercices.">
-  <title>Allemand | Willkommen in Deutschland</title>
-  <link rel="stylesheet" href="../../css/style.css">
-  <script src="../../js/main.js" defer></script>
-</head>
-
-<body>
-  <a class="skip-link" href="#contenu">Aller au contenu</a>
-
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Apprendre l'allemand : vocabulaire par th&egrave;me, grammaire, conjugaison et exercices." name="description"/>
+  <title>
+   Allemand | Willkommen in Deutschland
+  </title>
+  <link href="../../css/style.css" rel="stylesheet"/>
+  <script defer="" src="../../js/main.js">
+  </script>
+ </head>
+ <body>
+  <a class="skip-link" href="#contenu">
+   Aller au contenu
+  </a>
   <header class="site-header">
-    <a class="logo" href="../../index.html">
-      Willkommen <span>in Deutschland</span>
+   <a class="logo" href="../../index.html">
+    Willkommen
+    <span>
+     in Deutschland
+    </span>
+   </a>
+   <button aria-controls="navigation" aria-expanded="false" class="menu-toggle" type="button">
+    Menu
+   </button>
+   <nav aria-label="Navigation principale" class="main-nav" id="navigation">
+    <a href="../../index.html">
+     Accueil
     </a>
-
-    <button class="menu-toggle" type="button"
-      aria-expanded="false" aria-controls="navigation">
-      Menu
-    </button>
-
-    <nav id="navigation" class="main-nav" aria-label="Navigation principale">
-      <a href="../../index.html">Accueil</a>
-      <a href="../decouvrir/index.html">Découvrir</a>
-      <a aria-current="page" href="../allemand/index.html">Allemand</a>
-      <a href="../culture/index.html">Culture</a>
-      <a href="../voyager/index.html">Voyager</a>
-      <a href="../jeux/index.html">Jeux & quiz</a>
-      <a href="../ressources/index.html">Ressources</a>
-    </nav>
+    <a href="../decouvrir/index.html">
+     D&eacute;couvrir
+    </a>
+    <a aria-current="page" href="../allemand/index.html">
+     Allemand
+    </a>
+    <a href="../culture/index.html">
+     Culture
+    </a>
+    <a href="../voyager/index.html">
+     Voyager
+    </a>
+    <a href="../jeux/index.html">
+     Jeux &amp; quiz
+    </a>
+    <a href="../ressources/index.html">
+     Ressources
+    </a>
+   </nav>
   </header>
-
   <main id="contenu">
-
-    <!-- PRESENTATION -->
-    <section class="page-hero">
-      <p class="eyebrow">Deutsch lernen</p>
-      <h1>Apprendre l'allemand</h1>
-      <p class="hero-intro">
-        Bienvenue dans ton espace d'apprentissage de l'allemand !
-        Découvre du vocabulaire, apprends les règles de grammaire
-        et entraîne-toi à ton rythme.
-      </p>
-    </section>
-
-    <!-- SOMMAIRE -->
-    <section class="section">
-      <div class="section-heading">
-        <p class="eyebrow">Apprentissage</p>
-        <h2>Les différentes rubriques</h2>
+   <!-- PRESENTATION -->
+   <section class="page-hero">
+    <p class="eyebrow">
+     Deutsch lernen
+    </p>
+    <h1>
+     Apprendre l'allemand
+    </h1>
+    <p class="hero-intro">
+     Bienvenue dans ton espace d'apprentissage de l'allemand !
+        D&eacute;couvre du vocabulaire, apprends les r&egrave;gles de grammaire
+        et entra&icirc;ne-toi &agrave; ton rythme.
+    </p>
+   </section>
+   <!-- SOMMAIRE -->
+   <section class="section">
+    <div class="section-heading">
+     <p class="eyebrow">
+      Apprentissage
+     </p>
+     <h2>
+      Les diff&eacute;rentes rubriques
+     </h2>
+    </div>
+    <div class="card-grid">
+     <article class="card">
+      <div aria-hidden="true" class="card-symbol">
+       📚
       </div>
-
-      <div class="card-grid">
-
-        <article class="card">
-          <div class="card-symbol" aria-hidden="true">📚</div>
-          <h3>Vocabulaire</h3>
-          <p>Apprendre de nouveaux mots et expressions classés par thème.</p>
-          <a href="vocabulaire/index.html">Découvrir les thèmes</a>
-        </article>
-
-        <article class="card">
-          <div class="card-symbol" aria-hidden="true">✏️</div>
-          <h3>Grammaire</h3>
-          <p>Comprendre la construction des phrases et les règles allemandes.</p>
-          <a href="grammaire/index.html">Découvrir</a>
-        </article>
-
-        <article class="card">
-          <div class="card-symbol" aria-hidden="true">🔄</div>
-          <h3>Conjugaison</h3>
-          <p>Apprendre les verbes et leurs différentes formes.</p>
-          <a href="conjugaison/index.html">Découvrir</a>
-        </article>
-
-        <article class="card">
-          <div class="card-symbol" aria-hidden="true">🔊</div>
-          <h3>Prononciation</h3>
-          <p>Travailler les sons et améliorer sa compréhension orale.</p>
-          <a href="prononciation/index.html">Découvrir</a>
-        </article>
-
-        <article class="card">
-          <div class="card-symbol" aria-hidden="true">🎯</div>
-          <h3>Exercices et quiz</h3>
-          <p>Mettre ses connaissances en pratique.</p>
-          <a href="exercices/index.html">Découvrir</a>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- VOCABULAIRE -->
-    <section class="section" id="vocabulaire">
-      <div class="section-heading">
-        <p class="eyebrow">Wortschatz</p>
-        <h2>Le vocabulaire allemand</h2>
-      </div>
-
+      <h3>
+       Vocabulaire
+      </h3>
       <p>
-        Le vocabulaire est organisé en plusieurs thèmes pour faciliter
-        l'apprentissage et retrouver rapidement les mots recherchés.
+       Apprendre de nouveaux mots et expressions class&eacute;s par th&egrave;me.
       </p>
-
-      <a class="button" href="vocabulaire/index.html">
-        Accéder aux fiches de vocabulaire
+      <a href="vocabulaire/index.html">
+       D&eacute;couvrir les th&egrave;mes
       </a>
-    </section>
-
-    <!-- GRAMMAIRE -->
-    <section class="section content-section" id="grammaire">
-      <p class="eyebrow">Grammatik</p>
-      <h2>Grammaire</h2>
-      <p>
-        Retrouve ici les différentes notions de grammaire allemande.
-      </p>
-      <div class="placeholder">
-        <p>Zone de contenu à personnaliser.</p>
+     </article>
+     <article class="card">
+      <div aria-hidden="true" class="card-symbol">
+       ✏️
       </div>
-      <p><a href="grammaire/index.html">Accéder aux fiches de grammaire</a></p>
-    </section>
-
-    <!-- CONJUGAISON -->
-    <section class="section content-section" id="conjugaison">
-      <p class="eyebrow">Konjugation</p>
-      <h2>Conjugaison</h2>
+      <h3>
+       Grammaire
+      </h3>
       <p>
-        Retrouve ici les verbes allemands et leurs conjugaisons.
+       Comprendre la construction des phrases et les r&egrave;gles allemandes.
       </p>
-      <div class="placeholder">
-        <p>Zone de contenu à personnaliser.</p>
+      <a href="grammaire/index.html">
+       D&eacute;couvrir
+      </a>
+     </article>
+     <article class="card">
+      <div aria-hidden="true" class="card-symbol">
+       🔄
       </div>
-      <p><a href="conjugaison/index.html">Accéder aux fiches de conjugaison</a></p>
-    </section>
-
-    <!-- PRONONCIATION -->
-    <section class="section content-section" id="prononciation">
-      <p class="eyebrow">Aussprache</p>
-      <h2>Prononciation</h2>
+      <h3>
+       Conjugaison
+      </h3>
       <p>
-        Découvre les particularités de la prononciation allemande.
+       Apprendre les verbes et leurs diff&eacute;rentes formes.
       </p>
-      <div class="placeholder">
-        <p>Zone de contenu à personnaliser.</p>
+      <a href="conjugaison/index.html">
+       D&eacute;couvrir
+      </a>
+     </article>
+     <article class="card">
+      <div aria-hidden="true" class="card-symbol">
+       🔊
       </div>
-      <p><a href="prononciation/index.html">Accéder aux fiches de prononciation</a></p>
-    </section>
-
-    <!-- EXERCICES -->
-    <section class="section content-section" id="exercices">
-      <p class="eyebrow">Übungen</p>
-      <h2>Exercices et quiz</h2>
+      <h3>
+       Prononciation
+      </h3>
       <p>
-        Entraîne-toi avec des exercices pour vérifier tes connaissances.
+       Travailler les sons et am&eacute;liorer sa compr&eacute;hension orale.
       </p>
-      <div class="placeholder">
-        <p>Zone de contenu à personnaliser.</p>
+      <a href="prononciation/index.html">
+       D&eacute;couvrir
+      </a>
+     </article>
+     <article class="card">
+      <div aria-hidden="true" class="card-symbol">
+       🎯
       </div>
-      <p><a href="exercices/index.html">Accéder aux exercices</a></p>
-    </section>
-
+      <h3>
+       Exercices et quiz
+      </h3>
+      <p>
+       Mettre ses connaissances en pratique.
+      </p>
+      <a href="exercices/index.html">
+       D&eacute;couvrir
+      </a>
+     </article>
+    </div>
+   </section>
+   <!-- VOCABULAIRE -->
+   <section class="section" id="vocabulaire">
+    <div class="section-heading">
+     <p class="eyebrow">
+      Wortschatz
+     </p>
+     <h2>
+      Le vocabulaire allemand
+     </h2>
+    </div>
+    <p>
+     Le vocabulaire est organis&eacute; en plusieurs th&egrave;mes pour faciliter
+        l'apprentissage et retrouver rapidement les mots recherch&eacute;s.
+    </p>
+    <a class="button" href="vocabulaire/index.html">
+     Acc&eacute;der aux fiches de vocabulaire
+    </a>
+   </section>
+   <!-- GRAMMAIRE -->
+   <section class="section content-section" id="grammaire">
+    <p class="eyebrow">
+     Grammatik
+    </p>
+    <h2>
+     Grammaire
+    </h2>
+    <p>
+     Retrouve ici les diff&eacute;rentes notions de grammaire allemande.
+    </p>
+    <div class="placeholder">
+     <p>
+      Zone de contenu &agrave; personnaliser.
+     </p>
+    </div>
+    <p>
+     <a href="grammaire/index.html">
+      Acc&eacute;der aux fiches de grammaire
+     </a>
+    </p>
+   </section>
+   <!-- CONJUGAISON -->
+   <section class="section content-section" id="conjugaison">
+    <p class="eyebrow">
+     Konjugation
+    </p>
+    <h2>
+     Conjugaison
+    </h2>
+    <p>
+     Retrouve ici les verbes allemands et leurs conjugaisons.
+    </p>
+    <div class="placeholder">
+     <p>
+      Zone de contenu &agrave; personnaliser.
+     </p>
+    </div>
+    <p>
+     <a href="conjugaison/index.html">
+      Acc&eacute;der aux fiches de conjugaison
+     </a>
+    </p>
+   </section>
+   <!-- PRONONCIATION -->
+   <section class="section content-section" id="prononciation">
+    <p class="eyebrow">
+     Aussprache
+    </p>
+    <h2>
+     Prononciation
+    </h2>
+    <p>
+     D&eacute;couvre les particularit&eacute;s de la prononciation allemande.
+    </p>
+    <div class="placeholder">
+     <p>
+      Zone de contenu &agrave; personnaliser.
+     </p>
+    </div>
+    <p>
+     <a href="prononciation/index.html">
+      Acc&eacute;der aux fiches de prononciation
+     </a>
+    </p>
+   </section>
+   <!-- EXERCICES -->
+   <section class="section content-section" id="exercices">
+    <p class="eyebrow">
+     &Uuml;bungen
+    </p>
+    <h2>
+     Exercices et quiz
+    </h2>
+    <p>
+     Entra&icirc;ne-toi avec des exercices pour v&eacute;rifier tes connaissances.
+    </p>
+    <div class="placeholder">
+     <p>
+      Zone de contenu &agrave; personnaliser.
+     </p>
+    </div>
+    <p>
+     <a href="exercices/index.html">
+      Acc&eacute;der aux exercices
+     </a>
+    </p>
+   </section>
   </main>
-
   <footer class="site-footer">
-    <p>© <span data-year></span> Willkommen in Deutschland — Projet personnel.</p>
+   <p>
+    &copy;
+    <span data-year="">
+    </span>
+    Willkommen in Deutschland &mdash; Projet personnel.
+   </p>
   </footer>
-
-</body>
+ </body>
 </html>
